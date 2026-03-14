@@ -1,0 +1,7 @@
+﻿Build started at 12:16 PM...
+1>------ Build started: Project: MathTutor, Configuration: Debug x64 ------
+1>  MathTutor.cpp
+1>C:\Users\imsos\source\repos\MathTutor\MathTutor.cpp(15,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+1>  MathTutor.vcxproj -> C:\Users\imsos\source\repos\MathTutor\x64\Debug\MathTutor.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 12:16 PM and took 01.056 seconds ==========
